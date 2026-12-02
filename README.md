@@ -1,5 +1,6 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE: 18\11\2019
+## NAME HARINI KARTHIKA N S
 
 ## AIM:
 To create a 3D model from given orthographic projection.
@@ -41,6 +42,8 @@ To create a 3D model from given orthographic projection.
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+<img width="1103" height="769" alt="WhatsApp Image 2026-12-02 at 11 11 04 PM" src="https://github.com/user-attachments/assets/eec64806-00db-4f49-ba48-492b4ebf3110" />
+<img width="741" height="502" alt="Screenshot 2026-12-02 231330" src="https://github.com/user-attachments/assets/105547c6-21a2-409f-bf19-d4a9ebc0f002" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
